@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "title": "Auriculares inalámbricos",
+    "price": 79.99,
+    "stock": 10,
+    "img": "assets/auriculares.png"
+  },
+  {
+    "id": 2,
+    "title": "Smartwatch",
+    "price": 149.99,
+    "stock": 5,
+    "img": "assets/smartwatch.png"
+  },
+  {
+    "id": 3,
+    "title": "Teclado mecánico",
+    "price": 99.99,
+    "stock": 8,
+    "img": "assets/teclado.png"
+  },
+  {
+    "id": 4,
+    "title": "Mouse gamer",
+    "price": 49.99,
+    "stock": 12,
+    "img": "assets/mouse.png"
+  }
+]
